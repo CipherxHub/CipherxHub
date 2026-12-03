@@ -17,8 +17,8 @@
 <hr>
 
 <!-- WEATHER_SECTION_START -->
-Weather in 🌆 **Bhopal**: Few clouds, 26.02°C  
-_Last updated: 2026-12-02 14:08 IST_
+Weather in 🌆 **Bhopal**: Haze, 24.13°C  
+_Last updated: 2026-12-03 16:39 IST_
 <!-- WEATHER_SECTION_END -->
 
 ## 🌐 Socials:
