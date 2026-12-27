@@ -1,0 +1,7 @@
+preview/
+build/cache/
+__pycache__/
+build/private-words.txt
+apply-repo-details.sh
+repo-details-before.json
+AGENTS.md

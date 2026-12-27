@@ -1,141 +1,91 @@
+<!-- Generated. Edit build/content.py, then run: python build/build.py text. -->
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="art/hero-night-tall.svg"><source media="(max-width: 600px)" srcset="art/hero-dawn-tall.svg"><source media="(prefers-color-scheme: dark)" srcset="art/hero-night-wide.svg"><img alt="CIPHERXHUB in giant ice letters behind the real Himalayan skyline, decrypting into HIMALAYA. Flags on four summits read Cyber Security, DevOps, AI / ML and Generative AI." src="art/hero-dawn-wide.svg" width="100%"></picture>
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=gradient&text=Think%20encrypted.%20Design%20securely.%20Build%20smart.&fontSize=34&animation=twinkling&fontAlignY=35&reversal=false" width="100%"/>
+<a href="https://linkedin.com/in/himalayaydv"><img alt="LinkedIn" src="art/sign-linkedin.svg" width="230"></a> <a href="mailto:cipherxhub@proton.me"><img alt="Email" src="art/sign-email.svg" width="230"></a> <a href="https://cipherxhub.tech"><img alt="Portfolio" src="art/sign-portfolio.svg" width="230"></a>
 </p>
 
-<div style="display: flex; align-items: center; justify-content: space-between; width:100%;">
-  <div align="center">
-    <a href="https://git.io/typing-svg">
-      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=32&duration=6000&pause=1000&color=FFFFFF&background=FFF9F100&center=true&vCenter=true&multiline=true&random=false&width=600&height=120&lines=Hi+%F0%9F%91%8B%2C+I'm+Himalaya+Yadav+" alt="Typing SVG"/>
-    </a>
-  </div>
- <div align="center">
-    <img src="https://media1.tenor.com/m/nSaPpNxpfPIAAAAC/hacker.gif" width="550" alt="Cybersecurity GIF"/>
-  </div>
-</div>
+<picture><source media="(max-width: 600px)" srcset="art/postcard-tall.svg"><img alt="Namaste! Online I'm CipherxHub. Offline I'm Himalaya Yadav, named after a mountain range. So I picked four summits, and I'm climbing them all." src="art/postcard-wide.svg" width="100%"></picture>
 
-<h3 align="center" font="JetBrains+Mono">I'm always looking to collaborate on projects that have a real impact on everyday life. If you're working on something meaningful, feel free to reach out — let's make a difference together!</h3>
-<hr>
+<h3><img alt="Choose A Summit" src="art/title-summit.svg" width="370"></h3>
 
-<!-- WEATHER_SECTION_START -->
-Weather in 🌆 **Bhopal**: Haze, 18.13°C  
-_Last updated: 2026-12-28 01:01 IST_
-<!-- WEATHER_SECTION_END -->
-
-## 🌐 Socials:
-<div align="left" style="display: flex; justify-content: center;">
-  <a href="https://linkedin.com/in/himalayaydv">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" alt="LinkedIn" height="30" />
-  </a>
-  <a href="mailto:cipherxhub@proton.me">
-    <img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" alt="Email" height="30" />
-  </a>
-</div>
-
-<h2>💻 Tech Stack</h2>
-
-<h3>🔤 Programming Languages</h3>
-<img align="right" alt="Coding" width="450" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
-<p>
-  <a href="https://en.wikipedia.org/wiki/C_(programming_language)"><img src="https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white"></a>
-  <a href="https://isocpp.org/"><img src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white"></a>
-  <a href="https://www.oracle.com/java/"><img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white"></a>
-  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54"></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E"></a>
-  <a href="https://docs.microsoft.com/en-us/powershell/"><img src="https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white"></a>
-  <a href="https://www.gnu.org/software/bash/"><img src="https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white"></a>
+<p align="center">
+<a href="tracks/cyber-security.md"><img alt="Cyber Security poster: open this field" src="art/poster-security.svg" width="400"></a> <a href="tracks/devops.md"><img alt="DevOps poster: open this field" src="art/poster-devops.svg" width="400"></a> <a href="tracks/machine-learning.md"><img alt="AI / Machine Learning poster: open this field" src="art/poster-ml.svg" width="400"></a> <a href="tracks/generative-ai.md"><img alt="Generative AI poster: open this field" src="art/poster-genai.svg" width="400"></a>
 </p>
 
-<h3>🌐 Web Development</h3>
+<h3><img alt="Six Apps, Built With Ai" src="art/title-apps.svg" width="476"></h3>
 
-<p>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/HTML5"><img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white"></a>
-  <a href="https://flask.palletsprojects.com/"><img src="https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white"></a>
+<a href="tracks/android.md"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="art/apps-night-tall.svg"><source media="(max-width: 600px)" srcset="art/apps-dawn-tall.svg"><source media="(prefers-color-scheme: dark)" srcset="art/apps-night-wide.svg"><img alt="Six giant phones standing among the mountains, each running one of my apps: FitKatori, Flipnook, Campus app, Clackdeck, Lapdeck, Campus repairs app." src="art/apps-dawn-wide.svg" width="100%"></picture></a>
+
+<picture><source media="(max-width: 600px)" srcset="art/note-apps-tall.svg"><img alt="I had the ideas and AI wrote the code. The two student apps are just clients, so your data goes straight to the portal. Tap a patch to meet the app." src="art/note-apps-wide.svg" width="100%"></picture>
+
+<p align="center">
+<a href="tracks/android.md#fitkatori"><img alt="FitKatori" title="FitKatori" src="art/patch-fitkatori.svg" width="96"></a> <a href="tracks/android.md#flipnook"><img alt="Flipnook" title="Flipnook" src="art/patch-flipnook.svg" width="96"></a> <a href="tracks/android.md#campus-app"><img alt="Campus app" title="Campus app" src="art/patch-campus.svg" width="96"></a> <a href="tracks/android.md#clackdeck"><img alt="Clackdeck" title="Clackdeck" src="art/patch-clackdeck.svg" width="96"></a> <a href="tracks/android.md#lapdeck"><img alt="Lapdeck" title="Lapdeck" src="art/patch-lapdeck.svg" width="96"></a> <a href="tracks/android.md#campus-repairs-app"><img alt="Campus repairs app" title="Campus repairs app" src="art/patch-repairs.svg" width="96"></a>
 </p>
 
-<h3>📦 Deployment / Cloud</h3>
+<h3><img alt="Patches I'Ve Earned" src="art/title-patches.svg" width="421"></h3>
 
-<p>
-  <a href="https://www.netlify.com/"><img src="https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7"></a>
-  <a href="https://vercel.com/"><img src="https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white"></a>
-  <a href="https://cloud.google.com/"><img src="https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white"></a>
+<a href="https://github.com/CipherxHub/usbkey-guard"><picture><source media="(max-width: 600px)" srcset="art/ticket-usbkey-guard-tall.svg"><img alt="usbkey-guard. Keeps your Windows files encrypted until you plug in the right USB stick. On Pypi." src="art/ticket-usbkey-guard-wide.svg" width="100%"></picture></a>
+
+<a href="https://github.com/CipherxHub/student-portal-mcp"><picture><source media="(max-width: 600px)" srcset="art/ticket-portal-mcp-tall.svg"><img alt="student-portal-mcp. Lets an AI assistant tell you how many classes you can skip. Only 2 tools can change anything. 35 Tools." src="art/ticket-portal-mcp-wide.svg" width="100%"></picture></a>
+
+<a href="https://github.com/CipherxHub/CaptchX"><picture><source media="(max-width: 600px)" srcset="art/ticket-captchx-tall.svg"><img alt="CaptchX. Reads simple text captchas with a tiny model that runs entirely inside your browser. 20 Ms." src="art/ticket-captchx-wide.svg" width="100%"></picture></a>
+
+<a href="https://github.com/CipherxHub/cipherxhub-ikev2-vpn"><picture><source media="(max-width: 600px)" srcset="art/ticket-vpn-tall.svg"><img alt="ikev2-vpn. Turns a bare Linux server into a VPN. 22 manual steps became one script. 1 Script." src="art/ticket-vpn-wide.svg" width="100%"></picture></a>
+
+<a href="tracks/machine-learning.md"><picture><source media="(max-width: 600px)" srcset="art/ticket-road-study-tall.svg"><img alt="uav-road-damage-study. Teaching drones to spot cracks and potholes. A research project on training better detectors from aerial images. Research." src="art/ticket-road-study-wide.svg" width="100%"></picture></a>
+
+<a href="tracks/cyber-security.md"><picture><source media="(max-width: 600px)" srcset="art/ticket-secureface-tall.svg"><img alt="SecureFace Unlock. Opens Windows with your face and refuses a photo of it. Private." src="art/ticket-secureface-wide.svg" width="100%"></picture></a>
+
+<h3><img alt="The Climb So Far" src="art/title-trail.svg" width="361"></h3>
+
+<a href="https://github.com/CipherxHub?tab=repositories"><picture><source media="(max-width: 600px)" srcset="art/trail-tall.svg"><img alt="Trail map of my projects. Oct 2024: AES-Tools, file encryption. Mar 2025: Dns-Analyser, spotting DNS tunnels. Mar 2026: StealthWisp, Wi-Fi auditing. May 2026: ikev2-vpn, one-script VPN. Sep 2026: Road damage, cracks seen by drone. Oct 2026: Portal assistant, AI meets student life. Nov 2026: usbkey-guard, live on PyPI. Dec 2026: CaptchX, a model in the browser. Next summit: yours? Open to internships and freelance work." src="art/trail-wide.svg" width="100%"></picture></a>
+
+<h3><img alt="At Base Camp" src="art/title-camp.svg" width="293"></h3>
+
+<picture><source media="(max-width: 600px)" srcset="art/note-camp-tall.svg"><img alt="I write about security for WitWaves, lead technical teams in two student clubs, and I'm open to internships and freelance work." src="art/note-camp-wide.svg" width="100%"></picture>
+
+<p align="center">
+<a href="https://www.witwaves.in/blog/profile/@cipherxhub"><img alt="My articles on WitWaves" src="art/sign-articles.svg" width="230"></a>
 </p>
 
-<h3>🖥️ Web Servers</h3>
-
-<p>
-  <a href="https://httpd.apache.org/"><img src="https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white"></a>
-  <a href="https://www.nginx.com/"><img src="https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white"></a>
+<p align="center">
+<a href="https://courses.redteamleaders.com/exam-completion/e18363d585499bb6"><img alt="Certified Cybersecurity Educator Professional, Red Team Leaders, 2025" src="art/cert-educator.svg" width="270"></a> <a href="https://www.coursera.org/account/accomplishments/specialization/GIP6ZS7FV06U"><img alt="Google IT Support Specialization, 2026" src="art/cert-google.svg" width="270"></a> <a href="https://www.coursera.org/account/accomplishments/verify/MXJ9F12132SY"><img alt="Industrial IoT Markets and Security, University of Colorado Boulder, 2026" src="art/cert-iot.svg" width="270"></a>
 </p>
 
-<h3>🧠 Data Science / Analysis</h3>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="art/camp-night-tall.svg"><source media="(max-width: 600px)" srcset="art/camp-dawn-tall.svg"><source media="(prefers-color-scheme: dark)" srcset="art/camp-night-wide.svg"><img alt="Base camp under the peaks. Flags carry the tools Python, TypeScript, JavaScript, Bash, C++, Kotlin, Docker, Linux, ONNX and MCP. A yeti peeks over the ridge." src="art/camp-dawn-wide.svg" width="100%"></picture>
 
-<p>
-  <a href="https://numpy.org/"><img src="https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white"></a>
-  <a href="https://pandas.pydata.org/"><img src="https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white"></a>
-  <a href="https://matplotlib.org/"><img src="https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black"></a>
-</p>
+<h3><img alt="Crack The Cipher" src="art/title-cipher.svg" width="366"></h3>
 
-<h3>💾 Database</h3>
+<picture><source media="(max-width: 600px)" srcset="art/note-cipher-tall.svg"><img alt="Base camp picked up this radio message. Decode it and email me the secret word. The key is hidden on this page." src="art/note-cipher-wide.svg" width="100%"></picture>
 
-<p>
-  <a href="https://www.mysql.com/"><img src="https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white"></a>
-</p>
+```text
+FWG FZULD APQ HTDBEU KMMA. ALYVVQ CFRGOBA QNZUEH
+AW PENOBE APUS TS QOTMANP I UAUB FO MUGLK EUTS.
+TFE ZMORPT UOYL US DNMWIWAT.
+```
 
-<h3>🛠️ DevOps / CI-CD / Version Control</h3>
+<details>
+<summary>Hint 1: the method</summary>
+<br>
 
-<p>
-  <a href="https://git-scm.com/"><img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white"></a>
-  <a href="https://github.com/"><img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white"></a>
-  <a href="https://docs.github.com/en/actions"><img src="https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white"></a>
-</p>
+It's a [Vigenère cipher](https://en.wikipedia.org/wiki/Vigen%C3%A8re_cipher). Each letter of the key shifts one letter of the message, and spaces don't count.
+</details>
 
-<h3>⚙️ OS & Tools</h3>
+<details>
+<summary>Hint 2: the key</summary>
+<br>
 
-<p>
-  <a href="https://learn.microsoft.com/en-us/windows/terminal/"><img src="https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white"></a>
-  <a href="https://www.cisco.com/"><img src="https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black"></a>
-  <a href="https://www.raspberrypi.com/"><img src="https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi"></a>
-</p>
+Watch the ice letters at the top of this page. They spell **CIPHERXHUB** first. What do they turn into?
+</details>
 
-<h3>🧰 Productivity & Design</h3>
+<details>
+<summary>Cracked it?</summary>
+<br>
 
-<p>
-  <a href="https://www.notion.so/"><img src="https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white"></a>
-  <a href="https://acrobat.adobe.com/"><img src="https://img.shields.io/badge/Adobe%20Acrobat%20Reader-EC1C24.svg?style=for-the-badge&logo=Adobe%20Acrobat%20Reader&logoColor=white"></a>
-  <a href="https://www.canva.com/"><img src="https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white"></a>
-  <a href="https://www.gimp.org/"><img src="https://img.shields.io/badge/Gimp-657D8B?style=for-the-badge&logo=gimp&logoColor=FFFFFF"></a>
-</p>
+[Email me the secret word](mailto:cipherxhub@proton.me?subject=I%20cracked%20the%20cipher). Written your own solver? Send that too.
+</details>
 
-<h3>🎮 Gaming / Game Engines</h3>
+<br>
 
-<p>
-  <a href="https://www.unrealengine.com/"><img src="https://img.shields.io/badge/unrealengine-%23313131.svg?style=for-the-badge&logo=unrealengine&logoColor=white"></a>
-  <a href="https://www.epicgames.com/"><img src="https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white"></a>
-  <a href="https://store.steampowered.com/"><img src="https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white"></a>
-  <a href="https://www.riotgames.com/"><img src="https://img.shields.io/badge/riotgames-D32936.svg?style=for-the-badge&logo=riotgames&logoColor=white"></a>
-  <a href="https://www.xbox.com/"><img src="https://img.shields.io/badge/xbox-%23107C10.svg?style=for-the-badge&logo=xbox&logoColor=white"></a>
-</p>
-
-# 📊 GitHub Stats:
-<table style="border: none;">
-  <tr>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api?username=CipherxHub&theme=dark&hide_border=true&include_all_commits=true&count_private=true"/>
-    </td>
-    <td rowspan="2">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CipherxHub&theme=dark&hide_border=true&include_all_commits=true&count_private=true"/>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <img src="https://nirzak-streak-stats.vercel.app/?user=CipherxHub&theme=dark&hide_border=true"/>
-    </td>
-  </tr>
-</table>
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=CipherxHub&theme=radical&no-frame=false&no-bg=false&margin-w=4)
-
-![Snake animation (dark)](https://raw.githubusercontent.com/CipherxHub/CipherxHub/output/github-snake-dark.svg)
-
-![Footer](https://capsule-render.vercel.app/api?type=wave&height=200&color=gradient&text=“Cyber-Security%20is%20much%20more%20than%20a%20matter%20of%20IT.”%20―%20Stephane%20Nappo&fontSize=25&fontAlignY=77&reversal=false&section=footer)
+<sub>These are the real mountains, [drawn in Python](build) from [open elevation data](https://registry.opendata.aws/terrain-tiles/). Switch GitHub's theme to change night to dawn, and wait for the yeti.</sub>
